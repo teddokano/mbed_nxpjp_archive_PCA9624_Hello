@@ -18,8 +18,7 @@ int main()
 
 
 
-
-#if 0   //  Sample of using LedPwmOut API
+#if 0  //  Sample of using LedPwmOut API
 #include "mbed.h"
 #include "PCA9626.h"
 #include "PCA9622.h"
